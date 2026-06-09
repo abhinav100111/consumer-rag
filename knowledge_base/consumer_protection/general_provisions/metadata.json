@@ -1,0 +1,35 @@
+{
+  "domain": "consumer_protection",
+  "subdomain": "general_provisions",
+  "indexed": true,
+  "last_indexed": "2026-05-10T20:19:50.644658+00:00",
+  "total_chunks": 335,
+  "total_docs": 1,
+  "acts": [
+    "This Act may be called the Consumer Protection Act, 2019"
+  ],
+  "sections": [
+    "Section 1",
+    "Section 10"
+  ],
+  "key_takeaways": [
+    "Covers 2 sections across 1 act(s)"
+  ],
+  "doc_types": [
+    "Act"
+  ],
+  "jurisdiction": [
+    "All India"
+  ],
+  "description": "Document '📦 The Consumer Protection Act, 2019.pdf' covering This Act may be called the Consumer Protection Act, 2019.",
+  "documents": {
+    "📦 The Consumer Protection Act, 2019.pdf": {
+      "title": "📦 The Consumer Protection Act, 2019",
+      "summary": "Document '📦 The Consumer Protection Act, 2019.pdf' covering This Act may be called the Consumer Protection Act, 2019.",
+      "document_type": "Act",
+      "key_takeaways": [
+        "Covers 2 sections across 1 act(s)"
+      ]
+    }
+  }
+}

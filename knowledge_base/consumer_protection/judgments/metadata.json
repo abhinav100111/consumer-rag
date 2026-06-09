@@ -1,0 +1,93 @@
+{
+  "indexed": true,
+  "last_indexed": "2026-05-10T20:22:43.402857+00:00",
+  "total_chunks": 616,
+  "total_docs": 8,
+  "domain": "consumer_protection",
+  "subdomain": "judgments",
+  "acts": [
+    "Consumer Protection Act",
+    "Phonepe Private Limited is a company\nincorporated under the Companies Act, 1956",
+    "The petitioner further avers in the petition that it is only an\nintermediary as defined under the Information Technology Act,\n2000",
+    "Payment and Settlement System Act,\n2007",
+    "The petitioner is\ngoverned under the Payment and Settlement Systems Act, 2007",
+    "The Bankers Books Evidence Act, 1891"
+  ],
+  "doc_types": [
+    "Document",
+    "Act",
+    "Judgment"
+  ],
+  "jurisdiction": [
+    "All India"
+  ],
+  "description": "Document 'banking.PDF' covering Indian consumer law. | Document 'banking_1.PDF' covering Indian consumer law. | Document 'builder conflict 2.PDF' covering Indian consumer law. | Document 'Flipkart return conflict.pdf' covering Consumer Protection Act. | Document 'landmark_judgments.txt' covering Consumer Protection Act. | Document 'Make_My_Trip_India_Pvt_Ltd_vs_Damodar_Shriniwas_Prabhu_on_18_January_2023.PDF' covering Indian consumer law. | Document 'Phonepe_Private_Limited_vs_State_Of_Karnataka_on_29_April_2025-1.PDF' covering Phonepe Private Limited is a company\nincorporated under the Companies Act, 1956, The petitioner further avers in the petition that it is only an\nintermediary as defined under the Information Technology Act,\n2000. | Document 'property_judgement.pdf' covering Consumer Protection Act.",
+  "documents": {
+    "banking.PDF": {
+      "title": "Banking.Pdf",
+      "summary": "Document 'banking.PDF' covering Indian consumer law.",
+      "document_type": "Document",
+      "key_takeaways": []
+    },
+    "banking_1.PDF": {
+      "title": "Banking 1.Pdf",
+      "summary": "Document 'banking_1.PDF' covering Indian consumer law.",
+      "document_type": "Document",
+      "key_takeaways": []
+    },
+    "builder conflict 2.PDF": {
+      "title": "Builder Conflict 2.Pdf",
+      "summary": "Document 'builder conflict 2.PDF' covering Indian consumer law.",
+      "document_type": "Document",
+      "key_takeaways": []
+    },
+    "Flipkart return conflict.pdf": {
+      "title": "Flipkart Return Conflict",
+      "summary": "Document 'Flipkart return conflict.pdf' covering Consumer Protection Act.",
+      "document_type": "Act",
+      "key_takeaways": [
+        "Covers 1 sections across 1 act(s)"
+      ]
+    },
+    "landmark_judgments.txt": {
+      "title": "Landmark Judgments.Txt",
+      "summary": "Document 'landmark_judgments.txt' covering Consumer Protection Act.",
+      "document_type": "Judgment",
+      "key_takeaways": []
+    },
+    "Make_My_Trip_India_Pvt_Ltd_vs_Damodar_Shriniwas_Prabhu_on_18_January_2023.PDF": {
+      "title": "Make My Trip India Pvt Ltd Vs Damodar Shriniwas Prabhu On 18 January 2023.Pdf",
+      "summary": "Document 'Make_My_Trip_India_Pvt_Ltd_vs_Damodar_Shriniwas_Prabhu_on_18_January_2023.PDF' covering Indian consumer law.",
+      "document_type": "Document",
+      "key_takeaways": []
+    },
+    "Phonepe_Private_Limited_vs_State_Of_Karnataka_on_29_April_2025-1.PDF": {
+      "title": "Phonepe Private Limited Vs State Of Karnataka On 29 April 2025-1.Pdf",
+      "summary": "Document 'Phonepe_Private_Limited_vs_State_Of_Karnataka_on_29_April_2025-1.PDF' covering Phonepe Private Limited is a company\nincorporated under the Companies Act, 1956, The petitioner further avers in the petition that it is only an\nintermediary as defined under the Information Technology Act,\n2000.",
+      "document_type": "Act",
+      "key_takeaways": [
+        "Covers 2 sections across 6 act(s)"
+      ]
+    },
+    "property_judgement.pdf": {
+      "title": "Property Judgement",
+      "summary": "Document 'property_judgement.pdf' covering Consumer Protection Act.",
+      "document_type": "Act",
+      "key_takeaways": [
+        "Covers 2 sections across 1 act(s)"
+      ]
+    }
+  },
+  "sections": [
+    "Section 18",
+    "Section 91",
+    "Section 79",
+    "Section 67",
+    "Section 2"
+  ],
+  "key_takeaways": [
+    "Covers 1 sections across 1 act(s)",
+    "Covers 2 sections across 6 act(s)",
+    "Covers 2 sections across 1 act(s)"
+  ]
+}
